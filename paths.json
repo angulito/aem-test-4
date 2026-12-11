@@ -1,0 +1,8 @@
+{
+  "mappings": [
+    "/content/aem-test-4/:/"
+  ],
+  "includes": [
+    "/content/aem-test-4/"
+  ]
+}

@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p165857-e1775055.adobeaemcloud.com/bin/franklin.delivery/angulito/aem-test-4/main"
+    type: "markup"
+    suffix: ".html"
